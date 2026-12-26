@@ -3,3 +3,5 @@
 I'm building [**Aftermath**](https://aftermathvault.com), an insurance backup plan for renters and homeowners. Snap a photo of what you own, and have the proof ready when your insurer asks for it.
 
 [Web](https://aftermathvault.com) · [iOS](https://apps.apple.com/us/app/aftermath-home-inventory/id6768820118)
+
+<sub>On GitHub since October 2020</sub>
