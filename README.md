@@ -1,4 +1,7 @@
-<img src="./penguin.svg" width="100%" alt="Hand-drawn penguin in round glasses and big headphones, bobbing to music with a steaming mug">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./penguin-night.svg">
+  <img src="./penguin.svg" width="100%" alt="Hand-drawn penguin in round glasses and big headphones, bobbing to music with a steaming mug">
+</picture>
 
 I'm building [**Aftermath**](https://aftermathvault.com), an insurance backup plan for renters and homeowners. Snap a photo of what you own, and have the proof ready when your insurer asks for it.
 
